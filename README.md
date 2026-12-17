@@ -1,4 +1,4 @@
-<img src="Dedsec.jpeg" alt="banner" width="100%" />
+<img src="Dedsec_475179.jpeg" alt="banner" width="100%" />
 
 <h1 align="center">Hi 👋, I'm Zaimko</h1>
 
@@ -7,16 +7,23 @@
 </p>
 
 <p align="center">
+  <img src="qw.jpeg" alt="programmer" width="320" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=jorgecruzsilva2-lang&label=Profile+views&color=00ff9c&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/jorgecruzsilva2-lang?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" />
-  <img src="https://img.shields.io/github/stars/jorgecruzsilva2-lang?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" />
 </p>
 
 ---
 
 ### 🥷 About me
 
-```text
+<p align="center">
+  <img src="fd.jpeg" alt="eye" width="380" />
+</p>
+
+````text
 > whoami
 zaimko
 
@@ -29,7 +36,13 @@ I build tools for analysis and automation.
 🔍 Reverse engineering and binary analysis
 ⚡ Building: PY-to-archive
 🌱 Learning something new every day
-```
+````
+
+---
+
+### 🌍 Online from Brazil
+
+<img src="pppp.jpeg" alt="world map" width="100%" />
 
 ---
 
@@ -61,20 +74,8 @@ I build tools for analysis and automation.
   <img src="https://streak-stats.demolab.com?user=jorgecruzsilva2-lang&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=ffffff" />
 </p>
 
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jorgecruzsilva2-lang&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
-</p>
-
 ### 📈 Activity graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jorgecruzsilva2-lang&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=100&section=footer" width="100%" />
 </p>
