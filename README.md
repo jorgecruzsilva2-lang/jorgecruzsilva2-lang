@@ -3,23 +3,78 @@
 <h1 align="center">Hi 👋, I'm Zaimko</h1>
 
 <p align="center">
-  Reverse engineer by curiosity, builder by habit.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=Reverse+engineer+by+curiosity;Builder+by+habit;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript;Vibecoding+with+AI;Breaking+things+to+understand+them" alt="typing" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jorgecruzsilva2-lang&label=Profile+views&color=00ff9c&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/jorgecruzsilva2-lang?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" />
+  <img src="https://img.shields.io/github/stars/jorgecruzsilva2-lang?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" />
 </p>
 
 ---
 
 ### 🥷 About me
 
-I take software apart to see how it ticks. I work with C++, Python and JS,
-and I like building small tools for analysis and automation, with a lot of
-AI-assisted coding (vibecoding) along the way.
+```text
+> whoami
+zaimko
 
-- 🔍 Into reverse engineering and binary analysis
-- ⚡ Currently building: [PY-to-archive](https://github.com/jorgecruzsilva2-lang/PY-to-archive)
-- 🌱 Always learning, one commit at a time
+> cat about.txt
+I take software apart to see how it ticks.
+C++, Python and JS, plus a lot of AI-assisted coding (vibecoding).
+I build tools for analysis and automation.
+
+> status
+🔍 Reverse engineering and binary analysis
+⚡ Building: PY-to-archive
+🌱 Learning something new every day
+```
+
+---
 
 ### 💻 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,git,github,vscode,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,nodejs,html,css,git,github,linux,vscode,bash&theme=dark" />
+</p>
+
+### 🧰 Tools I play with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Ghidra-000000?style=for-the-badge&logo=ghidra&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jorgecruzsilva2-lang&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=00ff9c&text_color=c9d1d9" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jorgecruzsilva2-lang&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jorgecruzsilva2-lang&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=ffffff" />
+</p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=jorgecruzsilva2-lang&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
+</p>
+
+### 📈 Activity graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jorgecruzsilva2-lang&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=100&section=footer" width="100%" />
 </p>
