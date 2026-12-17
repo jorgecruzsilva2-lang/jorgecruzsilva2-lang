@@ -1,16 +1,25 @@
-## Hi there 👋
+<img src="Dedsec.jpeg" alt="banner" width="100%" />
 
-<!--
-**jorgecruzsilva2-lang/jorgecruzsilva2-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Zaimko</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Reverse engineer by curiosity, builder by habit.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🥷 About me
+
+I take software apart to see how it ticks. I work with C++, Python and JS,
+and I like building small tools for analysis and automation, with a lot of
+AI-assisted coding (vibecoding) along the way.
+
+- 🔍 Into reverse engineering and binary analysis
+- ⚡ Currently building: [PY-to-archive](https://github.com/jorgecruzsilva2-lang/PY-to-archive)
+- 🌱 Always learning, one commit at a time
+
+### 💻 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,git,github,vscode,linux&theme=dark" />
+</p>
