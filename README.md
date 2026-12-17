@@ -1,108 +1,158 @@
-<img src="banner.jpeg" alt="banner" width="100%" />
+ <div align="center">
 
-<h1 align="center">Hi 👋, I'm Zaimko</h1>
+# `ZAIMKO`
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Reverse+engineer+by+curiosity;Builder+by+habit;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript;Vibecoding+with+AI;Breaking+things+to+understand+them" alt="typing" />
-</p>
+### `> ACCESS GRANTED_`
 
-<p align="center">
-  <img src="programmer.png" alt="programmer" width="360" />
-</p>
+**Reverse engineer by curiosity. Builder by instinct.**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jorgecruzsilva2-lang&label=Profile+views&color=00ff9c&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/jorgecruzsilva2-lang?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" />
-  <img src="https://img.shields.io/github/stars/jorgecruzsilva2-lang?style=for-the-badge&color=0d1117&labelColor=0d1117&logo=github" />
-  <img src="https://img.shields.io/badge/Brazil-🇧🇷-0d1117?style=for-the-badge&labelColor=0d1117" />
-</p>
+*Understanding what others see as a black box.*
 
-<br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Exploring+the+unknown...;Reverse+Engineering+%26+Software+Development;Building+tools%2C+breaking+limits.;AI-assisted+development.;Always+learning.+Always+building.)](https://git.io/typing-svg)
 
-<h2 align="center">🥷 About me</h2>
+![Profile Views](https://komarev.com/ghpvc/?username=jorgecruzsilva2-lang&style=flat-square&color=00ff9d&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/jorgecruzsilva2-lang?style=flat-square&color=00ff9d&label=FOLLOWERS)
+![GitHub stars](https://img.shields.io/github/stars/jorgecruzsilva2-lang?style=flat-square&color=00ff9d&label=STARS)
 
-<p align="center">
-  <img src="eye.jpeg" alt="eye" width="420" />
-</p>
+</div>
 
-<pre>
-> whoami
-zaimko
+---
 
-> cat about.txt
-I take software apart to see how it ticks.
-C++, Python and JS, plus a lot of AI-assisted coding (vibecoding).
-I build tools for analysis and automation.
+## `01 // WHOAMI`
 
-> status
-[+] Reverse engineering and binary analysis
-[+] Building: PY-to-archive
-[+] Learning something new every day
-</pre>
+```bash
+┌──(zaimko㉿github)-[~]
+└─$ whoami
 
-<br>
+Zaimko
+```
 
-<h2 align="center">🌍 Online from Brazil</h2>
+I'm a developer driven by curiosity and the desire to understand how software works beneath the surface.
 
-<p align="center">
-  <img src="map.jpeg" alt="world map" width="100%" />
-</p>
+I enjoy exploring different programming languages, experimenting with technologies, reverse engineering and building tools that solve problems.
 
-<br>
+I don't limit myself to a single language or development approach. I believe the best way to learn is to experiment, investigate and create.
 
-<h2 align="center">💻 Tech stack</h2>
+**My mindset:**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,nodejs,html,css,git,github,linux,vscode,bash,docker,sqlite&theme=dark" />
-</p>
+- `01` — Understand before building.
+- `02` — Experiment beyond the obvious.
+- `03` — Turn ideas into working software.
+- `04` — Learn something new every day.
 
-<h2 align="center">🧰 Tools I play with</h2>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Ghidra-000000?style=for-the-badge&logo=ghidra&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-</p>
+## `02 // AREAS OF INTEREST`
 
-<br>
+| Field | Focus |
+|:---|:---|
+| 🔍 Reverse Engineering | Understanding software internals |
+| 🛡️ Cybersecurity | Security concepts and research |
+| 🤖 AI-assisted Coding | Vibecoding and AI-powered development |
+| ⚙️ Software Development | Building applications and tools |
+| 🧰 Automation | Creating utilities and simplifying workflows |
 
-<h2 align="center">⚡ Featured project</h2>
+---
+
+## `03 // TECH STACK`
+
+### Programming Languages
 
 <p align="center">
-  <a href="https://github.com/jorgecruzsilva2-lang/PY-to-archive">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jorgecruzsilva2-lang&repo=PY-to-archive&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9&icon_color=00ff9c" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,cs,html,css,java,lua&theme=dark" />
 </p>
 
-<br>
-
-<h2 align="center">📊 GitHub stats</h2>
+### Development Environment
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=jorgecruzsilva2-lang&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=00ff9c&text_color=c9d1d9" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jorgecruzsilva2-lang&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,windows&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=jorgecruzsilva2-lang&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=ffffff" />
-</p>
+---
 
-<h2 align="center">🏆 Trophies</h2>
+## `04 // FEATURED PROJECTS`
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=jorgecruzsilva2-lang&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
-</p>
+<div align="center">
 
-<h2 align="center">📈 Activity graph</h2>
+<a href="https://github.com/jorgecruzsilva2-lang/PY-to-archive">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jorgecruzsilva2-lang&repo=PY-to-archive&theme=transparent&hide_border=true&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9" />
+</a>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jorgecruzsilva2-lang&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" />
-</p>
+</div>
 
-<br>
+**More projects coming soon.**
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:30363d&height=120&section=footer" width="100%" />
-</p>
+---
+
+## `05 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jorgecruzsilva2-lang&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9d&icon_color=00ff9d&text_color=c9d1d9&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jorgecruzsilva2-lang&layout=compact&hide_border=true&bg_color=0d1117&title_color=00ff9d&text_color=c9d1d9" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=jorgecruzsilva2-lang&theme=dark&hide_border=true&background=0d1117&ring=00ff9d&fire=00ff9d&currStreakLabel=00ff9d" />
+
+</div>
+
+---
+
+## `06 // CONTRIBUTION GRAPH`
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jorgecruzsilva2-lang&bg_color=0d1117&color=00ff9d&line=00ff9d&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
+
+</div>
+
+---
+
+## `07 // TROPHIES`
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=jorgecruzsilva2-lang&theme=matrix&no-frame=true&no-bg=true&column=4&margin-w=10" />
+
+</div>
+
+---
+
+## `08 // CURRENT STATUS`
+
+```yaml
+username: Zaimko
+location: Brazil 🇧🇷
+
+interests:
+  - Reverse Engineering
+  - Cybersecurity
+  - Software Development
+  - AI-assisted Coding
+  - Automation
+
+languages:
+  - C++
+  - Python
+  - JavaScript
+  - C#
+  - HTML
+  - CSS
+  - Java
+  - Lua
+
+mindset: "Always exploring."
+status: "Building something new..."
+```
+
+---
+
+<div align="center">
+
+### `THE SYSTEM IS NEVER FULLY UNDERSTOOD.`
+
+**Stay curious. Keep building.**
+
+<sub>© Zaimko — 2026</sub>
+
+</div>
