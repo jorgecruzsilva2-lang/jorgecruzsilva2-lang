@@ -1,10 +1,13 @@
+<img src="https://i.ibb.co/PG69T0tG/Dedsec.jpg" alt="banner" width="100%" />
 
-<img src="[assets/banner.jpeg](https://ibb.co/v4jQsRD4)" alt="banner" width="100%" />
-
-<h1 align="center">Hi 👋, I'm Zaimko</h1>
+<h1 align="center">⚡ Zaimko ⚡</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=680&lines=Reverse+engineer+by+curiosity;Builder+by+habit;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript;Vibecoding+with+AI;Breaking+things+to+understand+them" alt="typing" />
+  <em>Reverse engineer by curiosity, builder by habit.</em>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F8F8F8&center=true&vCenter=true&random=false&width=720&height=60&lines=Reverse+engineer+by+curiosity;Builder+by+habit;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript;Vibecoding+with+AI;Breaking+things+to+understand+them" alt="typing" />
 </p>
 
 <p align="center">
@@ -18,35 +21,47 @@
 ### 🥷 About me
 
 ```text
-> whoami
+$ whoami
 zaimko
 
-> cat about.txt
+$ cat about.txt
 I take software apart to see how it ticks.
-C++, Python and JS, plus a lot of AI-assisted coding (vibecoding).
+I work with C++, Python and JS, plus a lot of AI-assisted
+coding (vibecoding) along the way.
 I build small tools for analysis and automation.
 
-> status
-🔍 Reverse engineering and binary analysis
-⚡ Building: PY-to-archive
-🌱 Learning something new every day
+$ uptime
+still learning, one commit at a time
+
+$ status
+[ 🔍 ] reverse engineering & binary analysis
+[ ⚡ ] building: PY-to-archive
+[ 🌱 ] learning something new every day
 ```
 
 ---
 
-### 💻 Tech stack
+### 🧰 What I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,nodejs,html,css,git,github,linux,vscode,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,nodejs,html,css,git,github,linux,vscode,bash,cmake&theme=dark" />
 </p>
-
-### 🧰 Tools I play with
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ghidra-30363d?style=for-the-badge&logo=ghidra&logoColor=ffffff" />
   <img src="https://img.shields.io/badge/Wireshark-30363d?style=for-the-badge&logo=wireshark&logoColor=ffffff" />
   <img src="https://img.shields.io/badge/Kali_Linux-30363d?style=for-the-badge&logo=kalilinux&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/IDA_Pro-30363d?style=for-the-badge&logoFiles=" />
+  <img src="https://img.shields.io/badge/IDA_Pro-30363d?style=for-the-badge" />
+</p>
+
+---
+
+### 🚀 Currently building
+
+<p align="center">
+  <a href="https://github.com/jorgecruzsilva2-lang/PY-to-archive">
+    <img src="https://img.shields.io/badge/PY--to--archive-Check%20it%20out-30363d?style=for-the-badge&logo=github&logoColor=ffffff" />
+  </a>
 </p>
 
 ---
