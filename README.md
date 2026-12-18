@@ -33,7 +33,6 @@
 | subsystem | detail |
 | :--- | :--- |
 | 🧠 **role** | reverse engineer / software builder |
-| 🔬 **focus** | binary analysis, tooling, automation |
 | 🌱 **state** | always learning, one commit at a time |
 | ⚡ **active** | building [PY-to-archive](https://github.com/jorgecruzsilva2-lang/PY-to-archive) |
 
