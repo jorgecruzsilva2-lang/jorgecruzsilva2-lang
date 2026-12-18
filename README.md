@@ -1,5 +1,5 @@
 
-<img src="assets/banner.jpeg" alt="banner" width="100%" />
+<img src="[assets/banner.jpeg](https://ibb.co/v4jQsRD4)" alt="banner" width="100%" />
 
 <h1 align="center">Hi 👋, I'm Zaimko</h1>
 
