@@ -46,9 +46,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ghidra-161b22?style=for-the-badge&logo=ghidra&logoColor=00ff9c" />
-  <img src="https://img.shields.io/badge/Wireshark-161b22?style=for-the-badge&logo=wireshark&logoColor=00ff9c" />
-  <img src="https://img.shields.io/badge/Kali_Linux-161b22?style=for-the-badge&logo=kalilinux&logoColor=00ff9c" />
-  <img src="https://img.shields.io/badge/Debian-161b22?style=for-the-badge&logo=debian&logoColor=00ff9c" />
   <img src="https://img.shields.io/badge/IDA_Pro-161b22?style=for-the-badge" />
 </p>
 
